@@ -8,7 +8,7 @@ Our lab investigates the molecular mechanisms that govern transport and traffick
 
 🌐 **Lab Website:** [yanglab.com](https://yanglab.com/)  
 🏛️ **Institution:** [Temple University](https://www.temple.edu/)  
-🔬 **Principal Investigator:** Dr. Weidong Yang  
+🔬 **Principal Investigator:** [Dr. Weidong Yang](https://cst.temple.edu/directory/weidong-yang)  
 
 ---
 
